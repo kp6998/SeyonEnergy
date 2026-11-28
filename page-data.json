@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "title": "Seyon Energy",
+    "keywords": "Free HTML Templates",
+    "description": "Free HTML Templates"
+  },
+  "brand": "Seyon Energy",
+  "navigation": [
+    { "label": "Home", "href": "#home" },
+    { "label": "About", "href": "#about" },
+    { "label": "Service", "href": "#service" },
+    { "label": "Team", "href": "#team" },
+    { "label": "FAQs", "href": "#faqs" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "hero": {
+    "slides": [
+      { "image": "img/carousel-1.jpg", "eyebrow": "Solar Energy", "title": "Innovative Solar Solution For Home" },
+      { "image": "img/carousel-2.jpg", "eyebrow": "Solar Energy", "title": "Let The Sun Work For Your Home" }
+    ],
+    "button": "Get A Quote"
+  },
+  "about": {
+    "image": "img/about.jpg",
+    "eyebrow": "About Us",
+    "highlight": "25+ Years Experience",
+    "heading": "In Solar Power Industry",
+    "description": "At sed est eirmod sanctus et amet diam magna. Dolore clita magna sed sed stet et, at magna rebum eirmod sanctus ut sed, stet tempor dolore rebum sit duo, dolore tempor sit est sit sanctus, sit justo sit invidunt clita ut justo diam magna. Erat eos nonumy labore dolor. Dolore kasd no et et et elitr. Erat sea dolor elitr diam sed lorem rebum et vero.",
+    "button": "Read More"
+  },
+  "services": {
+    "eyebrow": "Services",
+    "heading": "What We Cover",
+    "items": [
+      { "image": "img/product-1.jpg", "title": "Solar System" },
+      { "image": "img/product-2.jpg", "title": "Wind Turbine" },
+      { "image": "img/product-3.jpg", "title": "Wind Generator" }
+    ]
+  },
+  "team": {
+    "eyebrow": "Team",
+    "heading": "Meet The Team",
+    "description": "Lorem elitr magna stet rebum dolores sed. Est stet labore est lorem lorem",
+    "members": [
+      { "name": "Donald John", "role": "CEO & Founder", "image": "img/team-1.jpg" },
+      { "name": "Adam Phillips", "role": "Engineer", "image": "img/team-2.jpg" },
+      { "name": "Thomas Olsen", "role": "Engineer", "image": "img/team-3.jpg" },
+      { "name": "James Alien", "role": "Engineer", "image": "img/team-4.jpg" }
+    ],
+    "socialLinks": [
+      { "label": "Twitter", "href": "#", "icon": "twitter" },
+      { "label": "Facebook", "href": "#", "icon": "facebook-f" },
+      { "label": "LinkedIn", "href": "#", "icon": "linkedin-in" }
+    ]
+  },
+  "faqs": {
+    "eyebrow": "FAQs",
+    "heading": "You Should Know",
+    "groups": [
+      {
+        "heading": "Why Switch to Solar?",
+        "items": [
+          "Vero dolor amet no eos ipsum erat",
+          "Lorem tempor tempor gubergren dolor dolor dolor",
+          "Nonumy tempor dolores sadipscing duo",
+          "Kasd dolor ea dolores ut nonumy"
+        ]
+      },
+      {
+        "heading": "Why Choose Us?",
+        "items": [
+          "Vero dolor amet no eos ipsum erat",
+          "Lorem tempor tempor gubergren dolor dolor dolor",
+          "Nonumy tempor dolores sadipscing duo",
+          "Kasd dolor ea dolores ut nonumy"
+        ]
+      }
+    ],
+    "button": "Get A Quote"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "heading": "Get In Touch",
+    "noticeBeforeLink": "Receive messages instantly with our PHP and Ajax contact form - available in the",
+    "noticeLinkText": "Pro Version",
+    "noticeLink": "https://htmlcodex.com/downloading/?item=1442",
+    "noticeAfterLink": "only.",
+    "fields": [
+      { "type": "text", "id": "name", "placeholder": "Your Name" },
+      { "type": "email", "id": "email", "placeholder": "Your Email" },
+      { "type": "text", "id": "subject", "placeholder": "Subject" },
+      { "type": "textarea", "id": "message", "placeholder": "Message" }
+    ],
+    "submit": "Send Message"
+  },
+  "footer": {
+    "office": [
+      { "heading": "Our Office", "value": "123 Street, New York, USA" },
+      { "heading": "Email Us", "value": "info@example.com" },
+      { "heading": "Call Us", "value": "+012 345 6789" }
+    ],
+    "description": "Et et amet ut elitr ipsum sit dolor dolor dolore. Sit accusam elitr ut diam sit rebum. Eirmod duo kasd diam vero labore sea, est et et lorem ut at erat, gubergren ipsum et ipsum elitr et rebum rebum",
+    "socialLinks": [
+      { "label": "Twitter", "href": "#", "icon": "twitter" },
+      { "label": "Facebook", "href": "#", "icon": "facebook-f" },
+      { "label": "LinkedIn", "href": "#", "icon": "linkedin-in" },
+      { "label": "Instagram", "href": "#", "icon": "instagram" }
+    ],
+    "productsHeading": "Our Products",
+    "products": [
+      "Solar System",
+      "Wind Turbine",
+      "Wind Generator",
+      "Solar Energy",
+      "Solar Panel"
+    ],
+    "newsletter": {
+      "heading": "Newsletter",
+      "description": "Rebum labore lorem dolores kasd est, et ipsum amet et at kasd, ipsum sea tempor magna tempor. Accu kasd sed ea duo ipsum. Dolor duo eirmod sea justo no lorem est diam",
+      "placeholder": "Your Email Address",
+      "button": "Sign Up"
+    },
+    "copyright": "Your Site Name",
+    "creditText": "Designed by",
+    "creditName": "HTML Codex",
+    "creditLink": "https://htmlcodex.com"
+  }
+}
